@@ -9,6 +9,8 @@
 IT support gave me the ground floor: Active Directory, VPN, 2FA and networks.<br/>
 Today I develop with **TypeScript, React, SQL, PHP and Oracle APEX**.
 
+<a href="https://www.linkedin.com/in/sa%C3%BAl-l%C3%A1zaro-casterad-349266211/"><b>Contact me on LinkedIn →</b></a>
+
 </div>
 
 <br/>
@@ -41,8 +43,6 @@ Today I develop with **TypeScript, React, SQL, PHP and Oracle APEX**.
 | ✅ &nbsp;Done | Google Workspace Administrator Professional Certificate |
 | 🌸 &nbsp;Now | Google Cybersecurity Certificate |
 | ⬜ &nbsp;Next | TryHackMe → CompTIA Security+ |
-
-<sub>Roadmap and certification tracker live in <a href="https://github.com/TenMM2/cybersecurity-portfolio">cybersecurity-portfolio</a>.</sub>
 
 </div>
 
