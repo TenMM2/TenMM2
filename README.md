@@ -4,7 +4,7 @@
 
 <div align="center">
 
-### I build web apps end to end, and I'm moving into cybersecurity.
+### I build web apps end to end.
 
 IT support gave me the ground floor: Active Directory, VPN, 2FA and networks.<br/>
 Today I develop with **TypeScript, React, SQL, PHP and Oracle APEX**.
